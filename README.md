@@ -16,6 +16,7 @@
 ~/dsa_java_prep $ whoami
 &gt; a girl who refuses to just memorise solutions
 
+
 ~/dsa_java_prep $ cat goals.txt
 &gt; understand first. code second.
 &gt; spot patterns. flex complexity.
@@ -26,9 +27,7 @@
 &gt; language        : Java
 &gt; platform        : LeetCode,Codechef,HackerRank
 &gt; status          : Learning in progress
-&gt; confidence      : rising 📈
-
-      
+&gt; confidence      : rising 📈  
   </tr>
 </table>
 
