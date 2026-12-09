@@ -1,23 +1,19 @@
-
-
-# ☕ `DSA_Java_prep`
-
-### ☀️ solve · optimise · repeat ☀️
-
-<br>
-
-![Java](https://img.shields.io/badge/java-in%20my%20veins-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![LeetCode](https://img.shields.io/badge/leetcode-grinding-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)
-![Vibe](https://img.shields.io/badge/vibe-locked%20in-b388ff?style=for-the-badge)
-
-<br>
-
-</div>
 <div align="center">
-  <table>
-    <tr>
-      <td align="left">
-        <pre>
+
+<h1>☕ <i>DSA_Java_prep</i></h1>
+
+<h3>☀️ solve · optimise · repeat ☀️</h3>
+
+<p>
+  <img src="https://img.shields.io/badge/JAVA-IN%20MY%20VEINS-orange?style=for-the-badge" alt="Java" />
+  <img src="https://img.shields.io/badge/LEETCODE-GRINDING-yellow?style=for-the-badge" alt="LeetCode" />
+  <img src="https://img.shields.io/badge/VIBE-LOCKED%20IN-blueviolet?style=for-the-badge" alt="Vibe" />
+</p>
+
+<table>
+  <tr>
+    <td align="left">
+      <pre>
 ~/dsa_java_prep $ whoami
 &gt; a girl who refuses to just memorise solutions
 
@@ -29,46 +25,53 @@
 ~/dsa_java_prep $ ./status
 &gt; problems solved : 14+counting
 &gt; confidence      : rising 📈
-        </pre>
-      </td>
+      </pre>
+    </td>
+  </tr>
+</table>
+
+<hr />
+
+<h2>🎧 the playlist (topics)</h2>
+
+<table>
+  <thead>
+    <tr>
+      <th></th>
+      <th align="center"><i>track</i></th>
+      <th align="left"><i>the vibe</i></th>
     </tr>
-  </table>
-</div>
+  </thead>
+  <tbody>
+    <tr><td align="center">📦</td><td align="center">arrays</td><td>the OG. prefix sums and clean traversals</td></tr>
+    <tr><td align="center">🔤</td><td align="center">strings</td><td>char games and pattern hunting</td></tr>
+    <tr><td align="center">🗝️</td><td align="center">hashing</td><td>O(1) lookups, instant main character</td></tr>
+    <tr><td align="center">👆</td><td align="center">two-pointers</td><td>two indices, one plan</td></tr>
+    <tr><td align="center">🪟</td><td align="center">sliding-window</td><td>smooth moves, zero wasted work</td></tr>
+    <tr><td align="center">🔎</td><td align="center">binary-search</td><td>cut the chaos in half</td></tr>
+    <tr><td align="center">🔗</td><td align="center">linked-list</td><td>pointer gymnastics</td></tr>
+    <tr><td align="center">🥞</td><td align="center">stack-queue</td><td>LIFO vs FIFO, pick your fighter</td></tr>
+    <tr><td align="center">🌳</td><td align="center">trees</td><td>recursion, but make it pretty</td></tr>
+    <tr><td align="center">🕸️</td><td align="center">graphs</td><td>BFS, DFS, the whole web</td></tr>
+    <tr><td align="center">🧱</td><td align="center">dynamic-programming</td><td>final boss 👑</td></tr>
+  </tbody>
+</table>
 
-<br>
+<p>🌱 fresh repo, so folders drop as I unlock each topic.</p>
 
-## 🎧 the playlist (topics)
+<hr />
 
-| | track | the vibe |
-|:-:|:--|:--|
-| 📦 | `arrays` | the OG. prefix sums and clean traversals |
-| 🔤 | `strings` | char games and pattern hunting |
-| 🗝️ | `hashing` | O(1) lookups, instant main character |
-| 👆 | `two-pointers` | two indices, one plan |
-| 🪟 | `sliding-window` | smooth moves, zero wasted work |
-| 🔎 | `binary-search` | cut the chaos in half |
-| 🔗 | `linked-list` | pointer gymnastics |
-| 🥞 | `stack-queue` | LIFO vs FIFO, pick your fighter |
-| 🌳 | `trees` | recursion, but make it pretty |
-| 🕸️ | `graphs` | BFS, DFS, the whole web |
-| 🧱 | `dynamic-programming` | final boss 👑 |
+<h2>🧾 every solution comes with</h2>
 
-> 🌱 fresh repo, so folders drop as I unlock each topic.
+<p>
+  🔗 problem link &nbsp;&nbsp; 💭 approach &nbsp;&nbsp; ☕ java code &nbsp;&nbsp; ⏱️ time &nbsp;&nbsp; 💾 space<br />
+  <i>because "it passed" is not an explanation.</i>
+</p>
 
-<br>
+<hr />
 
-## 🧾 every solution comes with
+<h3>think clearly · code deliberately · improve continuously 💫</h3>
 
-`🔗 problem link` &nbsp; `💭 approach` &nbsp; `☕ java code` &nbsp; `⏱️ time` &nbsp; `💾 space`
-
-*because "it passed" is not an explanation.*
-
-<br>
-
-<div align="center">
-
-### think clearly · code deliberately · improve continuously 💫
-
-<sub>made with ☕ and stubbornness by <a href="https://github.com/SakshiGurme">Sakshi Gurme</a></sub>
+<p>made with ☕ and stubbornness by <a href="https://github.com/SakshiGurme">Sakshi Gurme</a></p>
 
 </div>
