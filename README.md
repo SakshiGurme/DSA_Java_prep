@@ -24,7 +24,7 @@
 > brute force → optimised → glow up ✨
 
 ~/dsa_java_prep $ ./status
-> problems solved : loading...
+> problems solved : 14+counting
 > confidence      : rising 📈
 ```
 
