@@ -56,7 +56,7 @@
   </tbody>
 </table>
 
-<p><code>🌱 fresh repo, so folders drop as I unlock each topic.</code></p>
+<p><img src="https://img.shields.io/badge/🌱_fresh_repo,_so_folders_drop_as_I_unlock_each_topic.-161b22?style=for-the-badge" alt="fresh repo" /></p>
 
 <hr />
 
@@ -71,6 +71,6 @@
 
 <h3>think clearly · code deliberately · improve continuously 💫</h3>
 
-<p><code>made with ☕ and stubbornness by <a href="https://github.com/SakshiGurme">Sakshi Gurme</a><code></code></p>
+<p><code>made with ☕ and stubbornness by <a href="https://github.com/SakshiGurme">Sakshi Gurme</a></code></p>
 
 </div>
