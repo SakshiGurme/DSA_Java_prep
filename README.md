@@ -63,9 +63,13 @@
 <h2>🧾 every solution comes with</h2>
 
 <p>
-  🔗 problem link &nbsp;&nbsp; 💭 approach &nbsp;&nbsp; ☕ java code &nbsp;&nbsp; ⏱️ time &nbsp;&nbsp; 💾 space<br />
-  <i>because "it passed" is not an explanation.</i>
+  🔗 problem link &nbsp;&nbsp; 💭 approach &nbsp;&nbsp; ☕ java code &nbsp;&nbsp; ⏱️ time &nbsp;&nbsp; 💾 space
 </p>
+<table>
+  <tr>
+    <td align="center"><i>✨ because <b>"it passed"</b> is not an explanation. ✨</i></td>
+  </tr>
+</table>
 
 <hr />
 
