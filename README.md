@@ -1,75 +1,69 @@
-# DSA_Java_prep
-Solve. Optimise. A journey through DSA with Java
+<div align="center">
 
-# 01 — THE DSA LOG
+<br>
 
-### Understanding the logic behind every problem.
+# ☕ `DSA_Java_prep`
 
-A personal repository documenting my exploration of Data Structures and Algorithms using Java.
+### 🌙 solve · optimise · repeat 🌙
 
-Not just a collection of accepted submissions, but a record of concepts learned, patterns recognised, mistakes corrected, and solutions improved.
+<br>
 
----
+![Java](https://img.shields.io/badge/java-in%20my%20veins-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![LeetCode](https://img.shields.io/badge/leetcode-grinding-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)
+![Vibe](https://img.shields.io/badge/vibe-locked%20in-b388ff?style=for-the-badge)
 
-### / THE PURPOSE
+<br>
 
-I created this repository to build strong problem-solving fundamentals and develop the ability to approach unfamiliar problems logically.
+</div>
 
-My focus:
-- Understanding before implementing.
-- Finding patterns across problems.
-- Comparing brute force and optimised solutions.
-- Analysing time and space complexity.
-- Writing readable and efficient Java code.
+```text
+~/dsa_java_prep $ whoami
+> a girl who refuses to just memorise solutions
 
----
+~/dsa_java_prep $ cat goals.txt
+> understand first. code second.
+> spot patterns. flex complexity.
+> brute force → optimised → glow up ✨
 
-### / THE COLLECTION
+~/dsa_java_prep $ ./status
+> problems solved : loading...
+> confidence      : rising 📈
+```
 
-| DIRECTORY | WHAT IT EXPLORES |
-|:--|:--|
-| `arrays/` | Traversal, prefix sums, manipulation |
-| `strings/` | Character operations and string patterns |
-| `hashing/` | HashMap, HashSet and frequency counting |
-| `two-pointers/` | Pointer movement and pair-based problems |
-| `sliding-window/` | Fixed and variable window techniques |
-| `binary-search/` | Search space reduction |
-| `linked-list/` | Node manipulation and pointers |
-| `stack-queue/` | LIFO, FIFO and monotonic structures |
-| `trees/` | Traversals and recursion |
-| `graphs/` | BFS, DFS and graph algorithms |
-| `dynamic-programming/` | Overlapping subproblems and optimisation |
+<br>
 
----
+## 🎧 the playlist (topics)
 
-### / HOW I DOCUMENT SOLUTIONS
+| | track | the vibe |
+|:-:|:--|:--|
+| 📦 | `arrays` | the OG. prefix sums and clean traversals |
+| 🔤 | `strings` | char games and pattern hunting |
+| 🗝️ | `hashing` | O(1) lookups, instant main character |
+| 👆 | `two-pointers` | two indices, one plan |
+| 🪟 | `sliding-window` | smooth moves, zero wasted work |
+| 🔎 | `binary-search` | cut the chaos in half |
+| 🔗 | `linked-list` | pointer gymnastics |
+| 🥞 | `stack-queue` | LIFO vs FIFO, pick your fighter |
+| 🌳 | `trees` | recursion, but make it pretty |
+| 🕸️ | `graphs` | BFS, DFS, the whole web |
+| 🧱 | `dynamic-programming` | final boss 👑 |
 
-Each solution aims to include:
+> 🌱 fresh repo, so folders drop as I unlock each topic.
 
-- Problem name and LeetCode link
-- Approach and key observation
-- Java implementation
-- Time complexity
-- Space complexity
+<br>
 
-The goal is to understand why a solution works, not simply whether it passes the test cases.
+## 🧾 every solution comes with
 
----
+`🔗 problem link` &nbsp; `💭 approach` &nbsp; `☕ java code` &nbsp; `⏱️ time` &nbsp; `💾 space`
 
-### / CURRENT STACK
+*because "it passed" is not an explanation.*
 
-`JAVA` `DATA STRUCTURES` `ALGORITHMS` `LEETCODE` `GIT`
+<br>
 
----
+<div align="center">
 
-### / THE ROAD AHEAD
+### think clearly · code deliberately · improve continuously 💫
 
-This repository will grow alongside my problem-solving journey.
+<sub>made with ☕ and stubbornness by <a href="https://github.com/SakshiGurme">Sakshi Gurme</a></sub>
 
-Some problems will be easy. Some will require multiple attempts. Both are part of the process.
-
-**Think clearly. Code deliberately. Improve continuously.**
-
----
-
-<sub>Maintained as a continuous learning project.</sub>
+</div>
