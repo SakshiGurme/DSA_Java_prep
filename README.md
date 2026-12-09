@@ -28,8 +28,7 @@
 &gt; status          : Learning in progress
 &gt; confidence      : rising 📈
 
-      </pre>
-    </td>
+      
   </tr>
 </table>
 
