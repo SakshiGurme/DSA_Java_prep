@@ -22,8 +22,12 @@
 &gt; brute force → optimised → glow up ✨
 
 ~/dsa_java_prep $ ./status
-&gt; problems solved : 14+counting
+&gt; problems solved : 14
+&gt; language        : Java
+&gt; platform        : LeetCode,Codechef,HackerRank
+&gt; status          : Learning in progress
 &gt; confidence      : rising 📈
+
       </pre>
     </td>
   </tr>
