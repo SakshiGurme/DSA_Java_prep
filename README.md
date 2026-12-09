@@ -13,20 +13,27 @@
 <br>
 
 </div>
-
-```text
+<div align="center">
+  <table>
+    <tr>
+      <td align="left">
+        <pre>
 ~/dsa_java_prep $ whoami
-> a girl who refuses to just memorise solutions
+&gt; a girl who refuses to just memorise solutions
 
 ~/dsa_java_prep $ cat goals.txt
-> understand first. code second.
-> spot patterns. flex complexity.
-> brute force → optimised → glow up ✨
+&gt; understand first. code second.
+&gt; spot patterns. flex complexity.
+&gt; brute force → optimised → glow up ✨
 
 ~/dsa_java_prep $ ./status
-> problems solved : 14+counting
-> confidence      : rising 📈
-```
+&gt; problems solved : 14+counting
+&gt; confidence      : rising 📈
+        </pre>
+      </td>
+    </tr>
+  </table>
+</div>
 
 <br>
 
