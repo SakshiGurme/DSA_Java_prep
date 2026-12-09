@@ -1,6 +1,6 @@
 <div align="center">
 
-<h1>☕ <i>DSA_Java_prep</i></h1>
+<h1>☕ DSA_Java_prep</h1>
 
 <h3>☀️ solve · optimise · repeat ☀️</h3>
 
@@ -57,7 +57,7 @@
   </tbody>
 </table>
 
-<p>🌱 fresh repo, so folders drop as I unlock each topic.</p>
+<p><code>🌱 fresh repo, so folders drop as I unlock each topic.</code></p>
 
 <hr />
 
@@ -72,6 +72,6 @@
 
 <h3>think clearly · code deliberately · improve continuously 💫</h3>
 
-<p>made with ☕ and stubbornness by <a href="https://github.com/SakshiGurme">Sakshi Gurme</a></p>
+<p><code>made with ☕ and stubbornness by <a href="https://github.com/SakshiGurme">Sakshi Gurme</a><code></code></p>
 
 </div>
