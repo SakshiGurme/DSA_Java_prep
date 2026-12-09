@@ -1,10 +1,10 @@
-<div align="center">
+<img width="512" height="512" alt="image" src="https://github.com/user-attachments/assets/3d27c38b-5e4a-4adc-93c1-3f3a6d8340dd" /><div align="center">
 
 <br>
 
 # ☕ `DSA_Java_prep`
 
-### 🌙 solve · optimise · repeat 🌙
+### ☀️ solve · optimise · repeat ☀️
 
 <br>
 
